@@ -1,0 +1,269 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INKAVIDA Productos Naturales</title>
+  <meta name="description" content="Catálogo oficial de productos naturales artesanales INKAVIDA - Sabiduría ancestral para tu salud natural. Consultas e informes WhatsApp: +51 923980880">
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f6f2ea;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      text-align: center;
+      background-color: #1f6b3a;
+      color: white;
+      padding: 40px 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+      line-height: 1.2;
+    }
+    header p {
+      font-size: 1.1em;
+      color: #f8eab8;
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+    header .tel {
+      font-size: 0.95em;
+      color: #ffffff;
+      margin-top: 10px;
+    }
+
+    .catalogo-titulo {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 1.6em;
+      color: #1f6b3a;
+      font-weight: bold;
+    }
+    .catalogo-sub {
+      text-align: center;
+      color: #444;
+      font-size: .95em;
+      margin-bottom: 20px;
+    }
+
+    .catalogo {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      padding: 0 20px 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .producto {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+      text-align: center;
+      padding: 15px;
+      transition: transform 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+    .producto:hover {
+      transform: scale(1.02);
+    }
+
+    /* 🔁 IMPORTANTE: nueva forma de mostrar las imágenes */
+    .producto img {
+      width: 100%;
+      max-height: 320px;          /* límite de alto, para que no se haga gigante */
+      object-fit: contain;        /* MOSTRAR TODO sin cortar nada */
+      background-color: #fff7c8;  /* fondo suave amarillito */
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 8px;               /* respiración alrededor para que no pegue al borde */
+      box-sizing: border-box;
+    }
+
+    .whatsapp {
+      display: inline-block;
+      background-color: #25d366;
+      color: white;
+      text-decoration: none;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 0.95em;
+      font-weight: bold;
+      margin-top: 16px;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #1f6b3a;
+      color: white;
+      padding: 20px 10px;
+      font-size: 0.9em;
+    }
+    footer .tel {
+      font-weight: bold;
+      color: #fff;
+    }
+    footer .lema {
+      margin-top: 8px;
+      font-style: italic;
+      color: #f8eab8;
+    }
+
+    /* Versión celular */
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.6em;
+      }
+      header p {
+        font-size: 1em;
+      }
+      .catalogo {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        padding: 0 10px 30px;
+      }
+      .producto {
+        padding: 10px;
+      }
+      .producto img {
+        max-height: 220px;   /* en celular más compacto */
+        padding: 6px;
+      }
+      .whatsapp {
+        font-size: 0.8em;
+        padding: 10px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <h1>INKAVIDA Productos Naturales</h1>
+    <p>Sabiduría ancestral para tu salud natural<br>
+    Atención personalizada y preparación artesanal con plantas medicinales del Perú.</p>
+    <div class="tel">
+      Consultas e informes WhatsApp: <strong>+51 923980880</strong>
+    </div>
+  </header>
+
+  <!-- TÍTULO DEL CATÁLOGO -->
+  <h2 class="catalogo-titulo">Catálogo Oficial INKAVIDA</h2>
+  <div class="catalogo-sub">
+    Envíos en Lima y a todo el Perú · Trato directo con el naturópata
+  </div>
+
+  <!-- CATÁLOGO -->
+  <main>
+    <section class="catalogo">
+
+      <div class="producto">
+        <img src="img/abuta.png" alt="ABUTA Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20ABUTA">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/gastritis.png" alt="GASTRITIS Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20GASTRITIS">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/higado.png" alt="HIGADO Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20HIGADO">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/prostata.png" alt="PROSTATA Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20PROSTATA">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/relajante.png" alt="RELAJANTE Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20RELAJANTE">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/renal.png" alt="RENAL Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20RENAL">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/calculos.png" alt="CALCULOS Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20CALCULOS">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/femenina.png" alt="FEMENINA Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20FEMENINA">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/una_de_gato.png" alt="UÑA DE GATO Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20UÑA%20DE%20GATO">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/antireuma.png" alt="ANTIREUMA Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20ANTIREUMA">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/multivitaminico.png" alt="MULTIVITAMINICO Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20MULTIVITAMINICO%20NATURAL">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/noni.png" alt="NONI Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20NONI">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/hemorragia.png" alt="HEMORRAGIA Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20HEMORRAGIA">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/estrenimiento.png" alt="ESTRENIMIENTO Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20ESTREÑIMIENTO">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/purgante.png" alt="PURGANTE Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20PURGANTE">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/florecimiento.png" alt="FLORECIMIENTO Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20FLORECIMIENTO">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/tonico_adan_eva.png" alt="TONICO ADAN Y EVA Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20TONICO%20ADAN%20Y%20EVA">Pedir por WhatsApp</a>
+      </div>
+
+      <div class="producto">
+        <img src="img/bronquios_adulto.png" alt="BRONQUIOS ADULTO Inkavida">
+        <a class="whatsapp" href="https://wa.me/51923980880?text=Estoy%20interesado%20en%20BRONQUIOS%20ADULTO">Pedir por WhatsApp</a>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    © 2025 INKAVIDA Productos Naturales · WhatsApp:
+    <span class="tel">+51 923980880</span><br/>
+    <div class="lema">“…el poder de las plantas!”</div>
+  </footer>
+
+</body>
+</html>
